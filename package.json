@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-eu-net-shorts",
+  "version": "0.1.0",
+  "description": "EU net short positions published by national regulators under the EU Short Selling Regulation (236/2012): a holder's net short position at or above 0.5% of an issuer's issued share capital is made public by the regulator. Sibling of `fca-shorts` (UK).",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-eu-net-shorts": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "eu-net-shorts"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-eu-net-shorts.git"
+  },
+  "mcpName": "io.github.pipeworx-io/eu-net-shorts",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "eu-net-shorts",
+    "gatewaySlug": "eu-net-shorts",
+    "sourceHash": "v1-6a07e4b1f9f128002ce1081cd9ac49dc826d4e0daf262d32bdc63ee5aeed3ae0",
+    "sourceCommit": "6ef7e336556f5519e19a4ba9dfaeaf5f083d0e42"
+  }
+}

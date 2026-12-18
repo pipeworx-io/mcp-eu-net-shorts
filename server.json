@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/eu-net-shorts",
+  "title": "Eu Net Shorts",
+  "description": "EU net short positions published by national regulators under the EU Short Selling Regulation…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/eu-net-shorts",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-eu-net-shorts",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/eu-net-shorts/mcp"
+    }
+  ]
+}
